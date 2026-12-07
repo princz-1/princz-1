@@ -2,8 +2,8 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=FFD166)](https://github.com/princz-1)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=2DD4BF)]((https://www.linkedin.com/in/princepanchal-developer/))
-[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge\&logo=instagram\&logoColor=FF7A7A)]((https://www.instagram.com/dora.techh/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=2DD4BF)](https://www.linkedin.com/in/princepanchal-developer/)
+[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge\&logo=instagram\&logoColor=FF7A7A)](https://www.instagram.com/dora.techh/)
 [![YouTube](https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge\&logo=youtube\&logoColor=FF4D4D)](https://www.youtube.com/@DoraTechh)
 
 </div>
